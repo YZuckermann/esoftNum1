@@ -1,0 +1,52 @@
+.house{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.dimohod{
+    background-color: #3f2b31;
+    width: 50px;
+    height: 100px;
+    margin-right: 500px;
+}
+
+.krisha{
+    width: 600px;
+    height: 0;
+    border-left: 190px solid transparent;
+    border-right: 150px solid transparent;
+    border-bottom: 120px solid  #005B5F;
+    border-radius: 20px 20px 20px 20px;
+}
+.osnovanie{
+    background-color: #564147;
+    width: 700px;
+    height: 400px;
+    z-index: 1;
+    display: flex;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+}
+.okno{
+    background-color: #d4dbff;
+    width: 300px;
+    height: 250px;
+    margin-left: 20px;
+    border-radius: 10px;
+    border: #3f2b31 7px double;
+    background: linear-gradient(to top, rgb(83, 141, 149), rgb(34, 75, 84));
+}
+.dver{
+    background-color: #3f2b31;
+    width: 150px;
+    height: 250px;
+    margin-top: 130px;
+    margin-left: 100px;
+    border: #3a272c 7px double;
+}
+.adress{
+    width: 100px;
+    height: 30px;
+    margin-bottom: 180px;
+}
